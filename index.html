@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SkillSync — Explore Careers</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <img src="assets/SkillSync_logo.png" alt="SkillSync logo" class="logo">
+        <div>
+          <h1 class="brand-title">SkillSync</h1>
+          <p class="brand-tag">Bridging Learning with Real-World Skills</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-btn active" href="index.html">Home</a>
+        <a class="nav-btn" href="about.html">About</a>
+        <a class="nav-btn" href="careers.html">Careers</a>
+        <a class="nav-btn" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <h2>Explore Your Career Path</h2>
+        <p class="lead">Find careers, learn required skills, and connect with mentors.</p>
+
+        <div class="search-wrap">
+          <input id="careerSearch" class="search-input" placeholder="Search careers (e.g. Doctor, Pharmacist, Engineer)" />
+          <button class="btn primary" id="searchBtn">Search</button>
+        </div>
+
+        <!-- search results panel (hidden until search) -->
+        <div id="resultsPanel" class="results-panel hidden" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Featured / Info -->
+    <section class="features container">
+      <div class="feature-card">
+        <h3>Mentor Chat</h3>
+        <p>Ask subject experts for guidance on careers and study paths.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Skill Challenges</h3>
+        <p>Hands-on projects to build real workplace skills.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Certificates</h3>
+        <p>Earn badges and share them with employers.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating chat button -->
+  <button id="chatToggle" class="chat-toggle" aria-label="Chat with mentor">💬</button>
+
+  <!-- Mentor Chat modal -->
+  <div id="mentorChat" class="chat-modal hidden" role="dialog" aria-label="Mentor chat">
+    <div class="chat-header">
+      <strong>Mentor Chat</strong>
+      <button id="chatClose" class="icon-btn" title="Close">✕</button>
+    </div>
+    <div id="chatMessages" class="chat-messages" aria-live="polite"></div>
+
+    <div class="chat-controls">
+      <input id="chatInput" class="chat-input" placeholder="Ask your mentor..." />
+      <button id="chatSend" class="btn primary">Send</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/SkillSync_logo.png" alt="SkillSync" class="footer-logo">
+        <div>
+          <strong>SkillSync</strong>
+          <div class="muted">© 2025 SkillSync</div>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
